@@ -1,0 +1,245 @@
+/* Style général */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  margin: 0;
+  padding: 0 0 60px 0;
+  color: #333;
+}
+
+/* En-tête et pied de page */
+header, footer {
+  background-color: #704caf;
+  color: white;
+  text-align: center;
+  padding: 15px;
+}
+
+/* Titres */
+h2 {
+  text-align: center;
+  color: #704caf;
+}
+
+/* Paragraphes et listes */
+p, ul {
+  text-align: center;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  display: inline-block;
+  margin: 0 10px;
+}
+
+/* Image de profil */
+img {
+  display: block;
+  margin: 20px auto;
+  border-radius: 50%;
+  border: 4px solid #704caf;
+}
+
+/* Sections */
+section {
+  background: white;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 800px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Liens */
+a {
+  color: #704caf;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #19b6f0;
+}
+
+/* Grille de projets */
+.projets-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  text-align: justify;
+}
+
+.projets-grid div {
+  background: #fdfdfd;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.projets-grid div:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Projets titres et paragraphes */
+.projets-grid div h3 {
+  color: #704caf;
+  font-size: 1.2em;
+  margin-bottom: 10px;
+}
+
+.projets-grid div p {
+  color: #444;
+  font-size: 0.97em;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Formulaire */
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 8px;
+  margin: 8px 0 16px 0;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+/* Boutons */
+button {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.cv-button {
+  background-color: #4cafa2;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.cv-button:hover {
+  background-color: #f710c2;
+}
+
+/* Bouton retour en haut */
+#backToTop {
+  position: fixed;
+  bottom: 70px;
+  right: 80px;
+  background-color: #4cacaf;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50%;
+  font-size: 18px;
+  display: none;
+  cursor: pointer;
+}
+
+/* Bouton mode sombre */
+#darkModeToggle {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  z-index: 1000;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+#darkModeToggle:hover {
+  background-color: #388e3c;
+}
+
+/* Mode sombre */
+body.dark-mode {
+  background-color: #121212;
+  color: #e0e0e0;
+}
+
+body.dark-mode section {
+  background-color: #1e1e1e;
+  border-color: #333;
+}
+
+body.dark-mode a {
+  color: #90caf9;
+}
+
+body.dark-mode footer {
+  background-color: #000;
+}
+
+body.dark-mode input,
+body.dark-mode textarea {
+  background-color: #222;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+body.dark-mode button {
+  background-color: #388e3c;
+}
+
+body.dark-mode #darkModeToggle {
+  background-color: #222;
+  color: #90caf9;
+}
+
+body.dark-mode .projets-grid div h3 {
+  color: #80e27e;
+}
+
+body.dark-mode .projets-grid div p {
+  color: #ccc;
+}
+
+/* Réseaux sociaux */
+.social-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 10px;
+  margin-right: 10px;
+  font-size: 1em;
+}
+
+
+.social-link {
+  background-color: #4caf50;
+  color: white;
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.social-link:hover {
+  background-color: #2e7d32;
+}
